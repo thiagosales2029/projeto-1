@@ -1,0 +1,26 @@
+//Código do projeto-1
+
+/*Link do projeto no Tinkercad: https://www.tinkercad.com/things/bwslu8pe1qz-1-kids-exemplo-1-acender-led-hello-world/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall*/
+
+//C++ code
+
+/*A função setup() é chamada 
+uma única vez.*/
+void setup()
+{
+	pinMode(13, OUTPUT);
+}
+
+/*A função loop() é executada 
+num laço de repetição enquanto durar
+o fornecimento de energia da placa*/
+void loop()
+{	//Acende o led.
+	digitalWrite(13, HIGH);
+  	//espera por meio segundo.
+  	delay(500);
+  	//apaga o led.
+  	digitalWrite(13, LOW);
+  	//espera por meio segundo.
+  	delay(500);
+}
